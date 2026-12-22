@@ -1,0 +1,8 @@
+{
+  "name": "classrescue",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/logic.test.js",
+    "test:ai": "node --test tests/ai.test.js"
+  }
+}

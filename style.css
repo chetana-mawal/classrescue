@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: #f3f5f9; color: #172033; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; background: #172554; color: #fff; }
+h1 { margin: 0; font-size: 22px; } header p { margin: 0; opacity: .8; font-size: 13px; }
+h2 { margin: 0 0 8px; font-size: 16px; }
+main { max-width: 1100px; margin: auto; padding: 16px; }
+section { background: #fff; border: 1px solid #dde2ec; border-radius: 10px; padding: 14px; margin-bottom: 14px; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.grid section { margin: 0; }
+form, .bar { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+input { flex: 1; min-width: 0; padding: 10px; font: inherit; border: 1px solid #b8c0d0; border-radius: 8px; }
+button { padding: 9px 14px; font: inherit; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; cursor: pointer; white-space: nowrap; }
+button.secondary, #examples button { background: #e5e9f3; color: #172033; }
+button:disabled { opacity: .45; cursor: default; }
+#examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+#examples button { font-size: 13px; padding: 5px 10px; }
+#status { margin: 8px 0 0; font-weight: 600; } #status:empty { display: none; }
+#status.error { color: #b91c1c; } #status.ask { color: #92400e; }
+.scroll { overflow-x: auto; }
+table { width: 100%; min-width: 620px; border-collapse: collapse; table-layout: fixed; }
+th, td { border: 1px solid #dde2ec; padding: 6px; vertical-align: top; text-align: left; font-size: 13px; }
+th { background: #eef1f8; } th:first-child { width: 62px; }
+td small { display: block; color: #4b5567; } del { color: #7b8294; margin-right: 4px; }
+.changed { background: #fef3c7; } .open { background: #fee2e2; color: #991b1b; }
+.tag { display: inline-block; font-size: 11px; font-weight: 700; margin-top: 3px; }
+.key { padding: 2px 8px; border-radius: 5px; font-size: 12px; } .legend { margin: 0 0 8px; }
+ul { margin: 0; padding-left: 18px; } li { margin-bottom: 6px; }
+.msg { border: 1px solid #dde2ec; border-radius: 8px; padding: 8px; margin-bottom: 6px; }
+.empty { color: #6b7280; margin: 0; }

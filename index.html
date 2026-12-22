@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClassRescue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div><h1>ClassRescue</h1><p>Fix today's timetable without creating clashes</p></div>
+    <button id="reset" class="secondary">Reset day</button>
+  </header>
+  <main>
+    <section>
+      <h2>What has gone wrong?</h2>
+      <form id="form">
+        <input id="message" maxlength="500" autocomplete="off" placeholder="e.g. Patil sir is on leave after 11" aria-label="Disruption message">
+        <button id="send">Check</button>
+      </form>
+      <div id="examples"></div>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section>
+      <div class="bar"><h2 id="tableTitle">Today's timetable</h2><button id="apply" disabled>Apply changes</button></div>
+      <p class="legend"><span class="key changed">Changed</span> <span class="key open">NO SOLUTION</span></p>
+      <div class="scroll"><table id="table"></table></div>
+    </section>
+
+    <div class="grid">
+      <section><h2>Affected classes</h2><div id="affected"></div></section>
+      <section><h2>Suggested changes</h2><div id="changes"></div></section>
+      <section><div class="bar"><h2>Student notice</h2><button id="copy" class="secondary" disabled>Copy</button></div><div id="notice"></div></section>
+      <section><h2>History of disruptions</h2><div id="history"></div></section>
+    </div>
+  </main>
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
